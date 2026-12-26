@@ -1,0 +1,9 @@
+id;name;manufacturer;price;quantity;minimumAge;minPlayers;maxPlayers;durationMinutes
+301;Silk Road Traders;TableTales;42.00;19;10;2;5;75
+302;Bear Forest Race;TableTales;18.50;33;4;2;4;20
+303;Word Builders;ClevGames;21.99;28;8;2;6;40
+304;Dungeon of Echoes;TableTales;58.75;8;14;1;4;120
+305;Memory Zoo;ClevGames;9.90;60;3;1;4;15
+306;Chess Travel Edition;ClevGames;16.20;0;6;2;2;45
+307;Island Rescue;TableTales;33.40;15;8;2;4;50
+308;Party Riddles;ClevGames;14.75;37;12;4;12;30

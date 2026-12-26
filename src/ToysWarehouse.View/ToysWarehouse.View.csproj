@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\ToysWarehouse.Controller\ToysWarehouse.Controller.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,9 @@
+id;name;manufacturer;price;quantity;minimumAge;material;heightCm
+101;Teddy Bear Classic;SoftPaws;19.99;45;0;cotton;35
+102;Polar Bear Snowy;SoftPaws;27.50;18;0;faux fur;50
+103;Sleepy Fox;CozyFriends;15.75;32;0;velour;28
+104;Giant Panda;CozyFriends;64.90;6;3;faux fur;110
+105;Bunny with Long Ears;SoftPaws;12.40;0;0;cotton;30
+106;Baby Dragon Spark;DreamPlush;22.30;21;3;velour;33
+107;Ocean Whale;DreamPlush;34.00;12;0;recycled polyester;60
+108;Pocket Kitten;CozyFriends;7.95;80;3;cotton;12

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.6.0" />
+    <PackageReference Include="NUnit" Version="3.13.3" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\ToysWarehouse.Domain\ToysWarehouse.Domain.csproj" />
+    <ProjectReference Include="..\..\src\ToysWarehouse.Dal\ToysWarehouse.Dal.csproj" />
+    <ProjectReference Include="..\..\src\ToysWarehouse.Service\ToysWarehouse.Service.csproj" />
+    <ProjectReference Include="..\..\src\ToysWarehouse.Controller\ToysWarehouse.Controller.csproj" />
+    <ProjectReference Include="..\..\src\ToysWarehouse.View\ToysWarehouse.View.csproj" />
+    <ProjectReference Include="..\..\src\ToysWarehouse.Main\ToysWarehouse.Main.csproj" />
+  </ItemGroup>
+
+</Project>

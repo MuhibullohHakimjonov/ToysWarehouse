@@ -1,0 +1,10 @@
+[
+  { "id": 501, "name": "Robo Dog Rex", "manufacturer": "TechBuddy", "price": 74.99, "quantity": 12, "minimumAge": 5, "functionCount": 14, "batteryCount": 3 },
+  { "id": 502, "name": "Dancing Robot Beat", "manufacturer": "TechBuddy", "price": 39.90, "quantity": 20, "minimumAge": 3, "functionCount": 6, "batteryCount": 4 },
+  { "id": 503, "name": "Coding Robot Pixel", "manufacturer": "MiniMaker", "price": 129.00, "quantity": 7, "minimumAge": 8, "functionCount": 25, "batteryCount": 2 },
+  { "id": 504, "name": "Dino Bot Roar", "manufacturer": "TechBuddy", "price": 56.45, "quantity": 0, "minimumAge": 5, "functionCount": 9, "batteryCount": 4 },
+  { "id": 505, "name": "Talking Bear Bot", "manufacturer": "SoftPaws", "price": 31.20, "quantity": 24, "minimumAge": 2, "functionCount": 5, "batteryCount": 3 },
+  { "id": 506, "name": "Space Rover Luna", "manufacturer": "MiniMaker", "price": 88.10, "quantity": 9, "minimumAge": 8, "functionCount": 11, "batteryCount": 6 },
+  { "id": 507, "name": "Pocket Bot Zip", "manufacturer": "TechBuddy", "price": 17.60, "quantity": 48, "minimumAge": 4, "functionCount": 3, "batteryCount": 1 },
+  { "id": 508, "name": "Robot Arm Builder", "manufacturer": "MiniMaker", "price": 99.95, "quantity": 6, "minimumAge": 10, "functionCount": 8, "batteryCount": 4 }
+]

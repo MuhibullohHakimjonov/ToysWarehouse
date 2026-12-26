@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>ToysWarehouse</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ToysWarehouse.Domain\ToysWarehouse.Domain.csproj" />
+    <ProjectReference Include="..\ToysWarehouse.Dal\ToysWarehouse.Dal.csproj" />
+    <ProjectReference Include="..\ToysWarehouse.Service\ToysWarehouse.Service.csproj" />
+    <ProjectReference Include="..\ToysWarehouse.Controller\ToysWarehouse.Controller.csproj" />
+    <ProjectReference Include="..\ToysWarehouse.View\ToysWarehouse.View.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Resources\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

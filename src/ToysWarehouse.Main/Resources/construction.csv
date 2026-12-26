@@ -1,0 +1,9 @@
+id;name;manufacturer;price;quantity;minimumAge;pieceCount;theme
+201;Knight Castle;BrickLand;89.99;14;8;1150;Medieval
+202;Space Station Orbit;BrickLand;119.50;7;10;1480;Space
+203;Wooden Blocks Rainbow;TimberPlay;24.90;40;1;60;Basics
+204;Farm Starter Set;BrickLand;29.95;26;4;210;Farm
+205;Bridge Engineer Kit;MiniMaker;45.00;11;9;320;Engineering
+206;Magnetic Tiles City;MiniMaker;54.60;0;3;100;City
+207;Pirate Ship;BrickLand;74.25;9;8;870;Pirates
+208;Marble Run Tower;TimberPlay;38.80;17;5;135;Physics

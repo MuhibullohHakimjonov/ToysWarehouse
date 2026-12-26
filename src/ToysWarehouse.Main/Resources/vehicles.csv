@@ -1,0 +1,9 @@
+id;name;manufacturer;price;quantity;minimumAge;scale;maxSpeedKmh;batteryCount
+401;Desert Buggy;TurboKid;69.90;13;8;1:16;30;2
+402;Police Car Patrol;TurboKid;34.50;22;5;1:24;12;4
+403;Speed Boat Wave;AquaRacer;52.80;10;8;1:25;20;3
+404;Mini Drone Firefly;SkyToys;79.00;5;12;1:10;18;1
+405;Fire Truck Hero;TurboKid;41.25;16;3;1:20;8;4
+406;Monster Truck Titan;TurboKid;95.60;0;10;1:10;45;2
+407;Rescue Helicopter;SkyToys;61.35;9;10;1:32;15;1
+408;Racing Car Comet;TurboKid;28.70;31;5;1:28;14;3
